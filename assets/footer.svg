@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" role="img" aria-label="Let's build something great together">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset=".55" stop-color="#140f33"/><stop offset="1" stop-color="#08202e"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<clipPath id="r"><rect width="1200" height="220" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#r)">
+<rect width="1200" height="220" fill="url(#bg)"/>
+<g opacity=".35"><path fill="#7c3aed" d="M0 150 C150 110 300 190 450 150 S750 110 900 150 S1200 190 1350 150 V220 H0Z"><animateTransform attributeName="transform" type="translate" values="0 0;-300 0" dur="14s" repeatCount="indefinite"/></path></g>
+<g opacity=".3"><path fill="#06b6d4" d="M0 170 C150 140 300 200 450 170 S750 140 900 170 S1200 200 1350 170 V220 H0Z"><animateTransform attributeName="transform" type="translate" values="-300 0;0 0" dur="10s" repeatCount="indefinite"/></path></g>
+<text x="600" y="92" font-size="38" font-weight="800" fill="url(#ac)" text-anchor="middle">Let's build something great together.</text>
+<text x="600" y="130" font-size="17" fill="#cbd5e1" text-anchor="middle">Open to remote full-time roles and contracts</text>
+</g>
+<rect x=".5" y=".5" width="1199" height="219" rx="23.5" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+</svg>

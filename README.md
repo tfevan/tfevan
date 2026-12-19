@@ -1,5 +1,6 @@
 <div align="center">
 
+
 <img src="assets/banner.svg" alt="Talha Faisal, Full-Stack Developer" width="100%">
 
 <br>
